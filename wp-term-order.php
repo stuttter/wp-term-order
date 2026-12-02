@@ -11,7 +11,6 @@
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Requires at least: 6.4
  * Requires PHP:      7.4
- * Tested up to:      7.1
  * Version:           2.3.1
  */
 
@@ -868,14 +867,14 @@ final class WP_Term_Order {
 				visibility: hidden !important;
 			}
 			.to-row-updating .check-column {
-				background: url('<?php echo admin_url( '/images/spinner.gif' );?>') 10px 9px no-repeat;
+				background: url('<?php echo esc_url( admin_url( '/images/spinner.gif' ) ); ?>') 10px 9px no-repeat;
 			}
 			@media print,
 			(-o-min-device-pixel-ratio: 5/4),
 			(-webkit-min-device-pixel-ratio: 1.25),
 			(min-resolution: 120dpi) {
 				.to-row-updating .check-column {
-					background-image: url('<?php echo admin_url( '/images/spinner-2x.gif' );?>');
+					background-image: url('<?php echo esc_url( admin_url( '/images/spinner-2x.gif' ) ); ?>');
 					background-size: 20px 20px;
 				}
 			}
