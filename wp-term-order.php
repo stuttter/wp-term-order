@@ -11,7 +11,7 @@
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Requires at least: 6.4
  * Requires PHP:      7.4
- * Version:           2.3.1
+ * Version:           2.3.2
  */
 
 // Exit if accessed directly
@@ -32,7 +32,7 @@ final class WP_Term_Order {
 	/**
 	 * @var string Plugin version
 	 */
-	public $version = '2.3.1';
+	public $version = '2.3.2';
 
 	/**
 	 * @var int Database version

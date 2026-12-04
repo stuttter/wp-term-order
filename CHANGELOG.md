@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.2
+
+- Declare compatibility with WordPress 7.2.
+
 ## 2.3.1
 
 - Remove the custom term-order column and schema version during deliberate uninstall on single-site and multisite installations.
