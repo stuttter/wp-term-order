@@ -6,7 +6,7 @@ License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Requires at least: 6.4
 Requires PHP:      7.4
 Tested up to:      7.2
-Stable tag:        2.3.1
+Stable tag:        2.3.2
 
 Sort taxonomy terms your way.
 
@@ -75,6 +75,9 @@ The WordPress support forums: https://wordpress.org/support/plugin/wp-term-order
 http://github.com/stuttter/wp-term-order/
 
 == Changelog ==
+
+= 2.3.2 =
+* Declare compatibility with WordPress 7.2.
 
 = 2.3.1 =
 * Remove the custom term-order column and schema version during deliberate uninstall on single-site and multisite installations.
